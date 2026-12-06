@@ -8,27 +8,27 @@
   "downloads": {
     "darwin-aarch64": {
       "url": "https://github.com/novelos-studio/download/releases/download/v1.7.0/NovelOS.app.tar.gz",
-      "size": 20087452,
-      "sha256": "bdecb492a101a817c43d2ad2030e3c771a781b70d69624dde0c43fb1d3070431",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcXlDUjNMRDVNVkpVTnA1cUJNL1h3TkcxQVU2bm4yZ01ieHYrUkYveTZPd3Q0MyszemliczJRUzRKK3Y2MlhpK0Z5Nm01MnFnMVJNQThUOFZnZjlSYjZXVnRVWkVUaHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI3MDQ0CWZpbGU6Tm92ZWxPUy5hcHAudGFyLmd6CmE3aEVwakZnRTVvSGRiQkI4SWg2Y0kwRG9FSzdNdDRoZDhhNHpOeU5PdThxMzVlcHk1Tys5bE1uc0tSVW1GME9rejA3SEZiOHhOdjRtZ01IcVphUEJnPT0K"
+      "size": 20087289,
+      "sha256": "167bf331f288aa68a93d6db67489b5c68dff187ede9d7d6a2403d9dcf4263dcb",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcXlDUjNMRDVNVlBDbERRakFNQVVkdG0xYzVvUkhhQXpZQ0NGelZ4aXVnajUyMy9XbXpNa3NybWk2SjI3c05yRHoxYTZNVVlZTUFiOEZYYWMzUTVFMjh5c3B1eDlZSHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTM4NjQwCWZpbGU6Tm92ZWxPUy5hcHAudGFyLmd6Ck1zLzJLTVBzV3oybWtjUWZjb09iSXFSSG93akNzd2NNSTJNekp3WXBXejArZHZTNjFRbGdOVHd5OVlnN1VNelA5cHFpRHhtZU90eU5VWVErcUp3NkNBPT0K"
     },
     "darwin-x86_64": {
       "url": "https://github.com/novelos-studio/download/releases/download/v1.7.0/NovelOS-intel.app.tar.gz",
-      "size": 20563205,
-      "sha256": "58a846bfd2cd56eeca746c54a687cc277c822b01e1fdad1b61cf6899604b3739",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcXlDUjNMRDVNVkcxalFKeG5ZRExXd2N2NENFWkxqZm1hUHNpOHA2U0lLKzh5aUdCQTdHNTZhRkd5YVZHS1hYc3Jya085aHdxUFd4cktNRy96dEIvZ0M2eXVITkwvVmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI3MDQ1CWZpbGU6Tm92ZWxPUy1pbnRlbC5hcHAudGFyLmd6CmJxNFpJc3REVTBVRnRKZzZJK1ZadVMwak5sWGtMR090S2Z6dkN0clJ2ZHZUWUc1Y1FtMmlQcVFnejJDc1AyakczQmhpMGJjZmRtRjdsYzRZVEhJb0JRPT0K"
+      "size": 20563179,
+      "sha256": "4f1c64493483b352365a8e1108db3f8745ec120cb0d342142c47889545d2cf7a",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcXlDUjNMRDVNVlBzVURSV2RDbStCT2pVUitKbDRVV2RtblY2K25oSjVIZlEyTFNjNkFKRys2NDV1eUhGb1lvMHd6TjdRUW1Ba3NwZjFzdUt0eVRXVy9pSndFZzlENWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTM4NjQxCWZpbGU6Tm92ZWxPUy1pbnRlbC5hcHAudGFyLmd6CmlGbEM4REo5VnhCdUZ2NERmaUlReGhGWnVhQlcxb3BQOSszZUlHMFEwNmkzYzJIL3l2Rmlla2V0Ukkrb011cXdsdUgzUkcwNTU1aVFwWm5sSXgvWER3PT0K"
     },
     "windows-x86_64-nsis": {
       "url": "https://github.com/novelos-studio/download/releases/download/v1.7.0/NovelOS-Setup.exe",
-      "size": 15563591,
-      "sha256": "cb2900a7210018e4bf8c883bdb4bee4bb6390e39206e1209af8c3458099978d9",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcXlDUjNMRDVNVkd5QkpzU2E1T29VNllsN0E1Mys3YVNETFE0T1VBSCt6RzF1NTFabGd4ZWMwLzlvWnZUU2E4QThpMGEvS3VEVW1sSkVmZnpjUlNCc1dSY0JHYUV6NkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI3MDQ2CWZpbGU6Tm92ZWxPUy1TZXR1cC5leGUKU1NWVU9iUmplOWFTL1pmRDVYQmFWWElhL2ZZaWpyRFVVWTFvMDhVb0xpSHBUZEI5a2YvRE9aRWIyamNNYys3MHNLZnh6SGNJbE5YNlRmcmlTSm9QRGc9PQo="
+      "size": 15559447,
+      "sha256": "d32035251b4af919808e2ab0ce2747c8348cfc972529438711a299147dfa928e",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcXlDUjNMRDVNVkRkOWRUUnpEellZSHRTZVhaTERuODBjRlBheGNZQTViRjRwSkVJbkdpS1JKb2VwbjNEaTVpcjZLQ1BnbVpIRDFSakk4RURwUjVjVXZCL01GYWU1Z0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTM4NjQyCWZpbGU6Tm92ZWxPUy1TZXR1cC5leGUKaCtzdEEwUW00dXpYQnQrWGNkSEJFeWRndWJrUzNEUEJZdVdwc1N2MzFRajdlSWZnUVhHVU9nNzdyeElqY3hmK285ZUhHZDBDaHRQbnlBQlJHektvQmc9PQo="
     },
     "windows-x86_64-msi": {
       "url": "https://github.com/novelos-studio/download/releases/download/v1.7.0/NovelOS-Setup.msi",
       "size": 18153472,
-      "sha256": "f7c6074f42e87ecee8119ed24ff8268d49dc32c86742393e12a6db0609338b40",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcXlDUjNMRDVNVkpaTTlIdk9rUHlaWWlZOC8vdlJValE2bTk2RW5jc0NNdjYyTlJucTEybVVSclErbkJ6eTg2MmFzNlkxVHR5clVqd2VLTml6MDd0bDBoNUk0MEpyVndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI3MDQ3CWZpbGU6Tm92ZWxPUy1TZXR1cC5tc2kKVk5mbnhxQWRvRXJaZnhHUWlXNThlLzlTSHpERmo0WXFEOGFMemtwczJxZ1hhek5KaFRSR2k5QjVHUUhUUW4rbHBjTEVpR2cwUXB1VERMTG9mQy9mQVE9PQo="
+      "sha256": "fa8454690fb39d4b0d5b56559aee0484659d82c2093dbdfa92f8e45e4927c4f9",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcXlDUjNMRDVNVkUxZ0tuajRUUndLenJkK0lWeXNiS2JUaytsRWcrblNGU2lvWHVtdVQzKy9CR05WbEJhVnkwcXN3dmdHSUNTQ3Y2ZXk2dGI0RHJSNWJQQXpER3dBdXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTM4NjQzCWZpbGU6Tm92ZWxPUy1TZXR1cC5tc2kKQlBTYnRjTkhYaERxczZCSVM2bFdMMCtweXEzeDQ3eFlYRFlUWHRzTENIMFhzc0xWSzB0bFliRStsWmk4VDFtMWRkSmUvODFxSmxwekRsamt5azlFQlE9PQo="
     }
   },
   "platforms": {
@@ -41,7 +41,7 @@
       "url": "https://github.com/novelos-studio/download/releases/download/v1.7.0/NovelOS-Setup-intel.dmg"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcXlDUjNMRDVNVkpaTTlIdk9rUHlaWWlZOC8vdlJValE2bTk2RW5jc0NNdjYyTlJucTEybVVSclErbkJ6eTg2MmFzNlkxVHR5clVqd2VLTml6MDd0bDBoNUk0MEpyVndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI3MDQ3CWZpbGU6Tm92ZWxPUy1TZXR1cC5tc2kKVk5mbnhxQWRvRXJaZnhHUWlXNThlLzlTSHpERmo0WXFEOGFMemtwczJxZ1hhek5KaFRSR2k5QjVHUUhUUW4rbHBjTEVpR2cwUXB1VERMTG9mQy9mQVE9PQo=",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcXlDUjNMRDVNVkUxZ0tuajRUUndLenJkK0lWeXNiS2JUaytsRWcrblNGU2lvWHVtdVQzKy9CR05WbEJhVnkwcXN3dmdHSUNTQ3Y2ZXk2dGI0RHJSNWJQQXpER3dBdXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTM4NjQzCWZpbGU6Tm92ZWxPUy1TZXR1cC5tc2kKQlBTYnRjTkhYaERxczZCSVM2bFdMMCtweXEzeDQ3eFlYRFlUWHRzTENIMFhzc0xWSzB0bFliRStsWmk4VDFtMWRkSmUvODFxSmxwekRsamt5azlFQlE9PQo=",
       "url": "https://github.com/novelos-studio/download/releases/download/v1.7.0/NovelOS-Setup.msi"
     }
   }
