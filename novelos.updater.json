@@ -1,48 +1,48 @@
 {
   "schema": 2,
-  "version": "1.7.0",
-  "pub_date": "2026-12-06T03:17:10Z",
-  "release_url": "https://github.com/novelos-studio/download/releases/tag/v1.7.0",
+  "version": "1.7.1",
+  "pub_date": "2026-12-14T13:56:08Z",
+  "release_url": "https://github.com/novelos-studio/download/releases/tag/v1.7.1",
   "notes": "A new version of NovelOS is available. Download the latest version from https://novelos.studio/downloads and install it manually.",
-  "release_notes": "## New\n\n- **World maps.** Every place in Cast & World has a map editor. Generate a world with AI or from a seed, add pins, paths, regions and labels, measure journeys, and export PNG or PDF. On desktop and phone.\n- **Relationship map.** Under The Web, connect characters with labelled lines: ally, rival, family, romance and more. On desktop and phone.\n- **Markdown editor.** Choose Rich text or Markdown in Settings > Editor. Spell check, margin notes, The Alchemist and dictation work in both. On desktop and phone.\n- **Dialogue view.** Read every line a character speaks, in order, or every spoken line in the book by speaker. On desktop and phone.\n- **Book tabs.** Keep several books open as tabs (Settings > General). On desktop.\n- **Split screen.** Open a second pane beside your chapter, or move it to another monitor. On desktop and on tablets held sideways.\n- **Front and back matter.** Add Copyright, Dedication, Acknowledgements, About the author and more (Settings > Editor), plus Prologue, Epilogue and Unnumbered chapters.\n- **Book styles.** Classic, Modern, Elegant or Minimal sets chapter openings, drop caps and scene breaks. PDFs get a contents page with page numbers.\n- **More keys and MCP tools.** 34 more commands have a shortcut, and AI tools over MCP can now edit maps, relationships and Review, with 131 tools and 15 skills.\n\n## Improved\n\n- **Faster typing in long chapters,** faster opening, switching and Cast & World, and a lighter start.\n- **Plainer wording** in all 22 languages, and one kind of searchable list everywhere.\n- **EPUBs work with Kindle and Apple Books,** and Word exports use proper headings.\n\n## Changed\n\n- **\"Novel\" is now \"Book\"** in the app, and renaming a character, place or lore entry updates every mention.\n\n## Fixed\n\n- Fixes for older Macs, iPhones and iPads, Japanese, Chinese and Korean typing, PDF drop caps and page numbers, EPUB language, audiobook export, and many phone screens.\n\nThe full list is in the changelog: https://novelos.studio/changelog",
+  "release_notes": "## Fixed\n\n- **No more conflict copies of your own writing.** When the connection dropped just after a sync had saved your changes, the next sync could treat them as someone else's and add a \"conflict from\" copy of the chapter, from this same computer. NovelOS now knows its own changes, so this no longer happens. Real conflicts, from another device, still make a copy so no text is lost. This applies to every sync service.\n- **Synced text shows in an open chapter.** A chapter open on screen now shows text that arrives from another device, and what you type while a sync runs is uploaded too.\n- **Windows: the window comes back after minimizing.** A maximized window that was minimized could come back as a tiny window that couldn't be resized. It now comes back maximized.\n- **Windows: updates install from the .msi.** After Restart now, NovelOS closed but the update didn't install. Windows wanted permission to install, and that prompt waited in the taskbar. The prompt now comes to the front. This update itself still goes through the old way: if NovelOS closes and nothing happens, click the flashing installer button in the taskbar and allow it, or download the .msi from novelos.studio/downloads.\n- **Typewriter Scroll stays with the cursor.** The cursor could be drawn a few lines away from where you were typing. It now stays on the line you are writing, keeps up with fast typing, and centres empty lines too. On desktop and phone, with the keyboard open.\n- **Recovery key saves as a file.** Save as file in Settings > Sync works again. If a save fails, the dialog now says so.\n- **Catalan and British English books.** Both are in the book language list in Overview. A Catalan book's exports use Catalan words, such as \"Capítol 3\" and \"Índex\".\n- **World and Lore descriptions.** A long description fills its box and scrolls inside it, like a character's biography.\n- **The sync conflict notice is visible.** It now sits above the page instead of under the toolbar.\n- **Spelling in the Markdown editor.** Accepting the same fix twice no longer adds extra letters, and a paragraph you type into while it is being checked is checked again.\n- **Smart Import in the trial.** Front and back matter pages no longer count toward the trial's chapter limit.\n- **New books.** A new book opens on its Overview again, and the + on the book tab strip no longer makes a book after you choose to stay where you were.",
   "downloads": {
     "darwin-aarch64": {
-      "url": "https://github.com/novelos-studio/download/releases/download/v1.7.0/NovelOS.app.tar.gz",
-      "size": 20087289,
-      "sha256": "167bf331f288aa68a93d6db67489b5c68dff187ede9d7d6a2403d9dcf4263dcb",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcXlDUjNMRDVNVlBDbERRakFNQVVkdG0xYzVvUkhhQXpZQ0NGelZ4aXVnajUyMy9XbXpNa3NybWk2SjI3c05yRHoxYTZNVVlZTUFiOEZYYWMzUTVFMjh5c3B1eDlZSHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTM4NjQwCWZpbGU6Tm92ZWxPUy5hcHAudGFyLmd6Ck1zLzJLTVBzV3oybWtjUWZjb09iSXFSSG93akNzd2NNSTJNekp3WXBXejArZHZTNjFRbGdOVHd5OVlnN1VNelA5cHFpRHhtZU90eU5VWVErcUp3NkNBPT0K"
+      "url": "https://github.com/novelos-studio/download/releases/download/v1.7.1/NovelOS.app.tar.gz",
+      "size": 20106750,
+      "sha256": "568fc90d144d975d6b60f57e773af2df7f6d59cbab13f2d1238ac8677ce14ee1",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcXlDUjNMRDVNVkoyRVl6ZFFkeFVIemZzVzZqS3RVRnlwSDF0MHcyTHgzM1NoWE1xclpmMUJnVGNNaG92d0lMNVBIQ0lLR2l5U1U1cUhPZUlmQS9ZVzFvRE9TKzY1Z0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjU2NTg3CWZpbGU6Tm92ZWxPUy5hcHAudGFyLmd6CmpEZnBEUmE5YllHRER5eS9xS2hFTVJrNFFqRUhISUdlWHlrclB2Qjd2cCtwc2grTFBVTlZ1OWR0UkNSUzBmZEV4aGFCS1k2Mm5ramZYWFlSMEwzVkN3PT0K"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/novelos-studio/download/releases/download/v1.7.0/NovelOS-intel.app.tar.gz",
-      "size": 20563179,
-      "sha256": "4f1c64493483b352365a8e1108db3f8745ec120cb0d342142c47889545d2cf7a",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcXlDUjNMRDVNVlBzVURSV2RDbStCT2pVUitKbDRVV2RtblY2K25oSjVIZlEyTFNjNkFKRys2NDV1eUhGb1lvMHd6TjdRUW1Ba3NwZjFzdUt0eVRXVy9pSndFZzlENWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTM4NjQxCWZpbGU6Tm92ZWxPUy1pbnRlbC5hcHAudGFyLmd6CmlGbEM4REo5VnhCdUZ2NERmaUlReGhGWnVhQlcxb3BQOSszZUlHMFEwNmkzYzJIL3l2Rmlla2V0Ukkrb011cXdsdUgzUkcwNTU1aVFwWm5sSXgvWER3PT0K"
+      "url": "https://github.com/novelos-studio/download/releases/download/v1.7.1/NovelOS-intel.app.tar.gz",
+      "size": 20564630,
+      "sha256": "ef9b2bdf153581a2a122b5e1ba8259ca3e8855eb0cb20a43341d50e6ee92883b",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcXlDUjNMRDVNVks4SFpGWTNPWDVuQzhsN0pJL1hzMVJxUWM1SWhFQ3AwRmxYeEdWUU5keG80Mnh0amlmaDBTbUMrTzRLS21BZ0NpZkdlemFuYi9LNXlJbjhwRVQvdVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjU2NTg4CWZpbGU6Tm92ZWxPUy1pbnRlbC5hcHAudGFyLmd6CnUva3llR01iYWJnY01MZ1oyU1NvQjl5djNwWWJTcDFzVVM2cTU4MkJDNlY0YnkwSVVtY3d2Wll3R1BrUUxkMVFPTWVvcHlKSUlqRUFvTXhpd0dKR0F3PT0K"
     },
     "windows-x86_64-nsis": {
-      "url": "https://github.com/novelos-studio/download/releases/download/v1.7.0/NovelOS-Setup.exe",
-      "size": 15559447,
-      "sha256": "d32035251b4af919808e2ab0ce2747c8348cfc972529438711a299147dfa928e",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcXlDUjNMRDVNVkRkOWRUUnpEellZSHRTZVhaTERuODBjRlBheGNZQTViRjRwSkVJbkdpS1JKb2VwbjNEaTVpcjZLQ1BnbVpIRDFSakk4RURwUjVjVXZCL01GYWU1Z0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTM4NjQyCWZpbGU6Tm92ZWxPUy1TZXR1cC5leGUKaCtzdEEwUW00dXpYQnQrWGNkSEJFeWRndWJrUzNEUEJZdVdwc1N2MzFRajdlSWZnUVhHVU9nNzdyeElqY3hmK285ZUhHZDBDaHRQbnlBQlJHektvQmc9PQo="
+      "url": "https://github.com/novelos-studio/download/releases/download/v1.7.1/NovelOS-Setup.exe",
+      "size": 15574504,
+      "sha256": "c83043f931c36d895de001650e9201b0459fc681b98dfbc5805007dd1d5837f5",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcXlDUjNMRDVNVkRTdklDZVl6Zzl2OW9vYWJRbGxqNG5QUzJNd1ZzaFcrUXdSQlZIS09DVGRRbEwvWXRqNGhrampVWktZdEgrM2JNYzBnUlk1Q1ZzMHV4Ylh6Z3pmSHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjU2NTg5CWZpbGU6Tm92ZWxPUy1TZXR1cC5leGUKQUcrS1hJS0d1bllKUWFteWsyeFVWcnZnZlg3dEFHbGNKTHlycXBPLytSblJIY2l3RkxZcG9vcU1POE9MTFNLRzhwRE40ZEVvZjFjaVJoR0FFVE1tQ0E9PQo="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/novelos-studio/download/releases/download/v1.7.0/NovelOS-Setup.msi",
-      "size": 18153472,
-      "sha256": "fa8454690fb39d4b0d5b56559aee0484659d82c2093dbdfa92f8e45e4927c4f9",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcXlDUjNMRDVNVkUxZ0tuajRUUndLenJkK0lWeXNiS2JUaytsRWcrblNGU2lvWHVtdVQzKy9CR05WbEJhVnkwcXN3dmdHSUNTQ3Y2ZXk2dGI0RHJSNWJQQXpER3dBdXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTM4NjQzCWZpbGU6Tm92ZWxPUy1TZXR1cC5tc2kKQlBTYnRjTkhYaERxczZCSVM2bFdMMCtweXEzeDQ3eFlYRFlUWHRzTENIMFhzc0xWSzB0bFliRStsWmk4VDFtMWRkSmUvODFxSmxwekRsamt5azlFQlE9PQo="
+      "url": "https://github.com/novelos-studio/download/releases/download/v1.7.1/NovelOS-Setup.msi",
+      "size": 18165760,
+      "sha256": "54d73c478c0e164d78791da09a8f8a750d5a58971adb1f834a485e1d2e8409af",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcXlDUjNMRDVNVk5oR2FLczk0WVRCU1djMXNobDk2MTFxYjljUTBNcHk0UUYvRGprMXFyOVA1dWpzdnhMVEJrS3BkY1hZcGNjTTF4eWNURUY3NTdEYXpsbUIydFJKOXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjU2NTkwCWZpbGU6Tm92ZWxPUy1TZXR1cC5tc2kKbEFtMTQxZGgxYW44V3VzdERCNzJESkgrUXJLRml0cXN0QzF3U1pCWU5LZmU1cWViTy94VkFDdTVyelZ2dDVVSi9RelQ0TzMvRW03aEhWUGVJODZHQ2c9PQo="
     }
   },
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcXlDUjNMRDVNVkxQamt1NHMveHMwL2pCVWM0eU9lczhXM1RmZW1qWU15aDgzM1ZNV3pvaTlZdU5uSkk4WGMzdWY4b2tpV2srbWwyaHl3NmVxNEExaDBwblZNT2ZTelE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI3MDQ5CWZpbGU6Tm92ZWxPUy1TZXR1cC5kbWcKS0FlUkZLT1ZuaHB4R0ZzY3FVdnl2N2J2MjdQTXZ3NnNtYk5UZko5QzZneld0Zm9obzdnQVZGSGZoNzFEWnlkOHdkTnhzS2IxUDIrUkZXTVlyNzg3Q1E9PQo=",
-      "url": "https://github.com/novelos-studio/download/releases/download/v1.7.0/NovelOS-Setup.dmg"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcXlDUjNMRDVNVkd6cDZNdmwweW9qQXZaaFhhOU81RjhvNk42RWZrTVV1NFByeXk1a2h2T0dZK2ZpV1AwOVJHdkhYQzVpQmJoSGVxdXQzWFdHYzV6V3Z5a25OQUxxaXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjU2NTkxCWZpbGU6Tm92ZWxPUy1TZXR1cC5kbWcKUWRpOWxaeGQ3dHNYVFhxN0w4a05WVnJuVmRQcUZtS0hsdGRjUlBwQ3BZQjE2YVcwWDdrd0lZRlp1V3dIcE5STUR4SjV5djlPRDBndjZRQXgzTU5UQ1E9PQo=",
+      "url": "https://github.com/novelos-studio/download/releases/download/v1.7.1/NovelOS-Setup.dmg"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcXlDUjNMRDVNVk8zazg1bnVWNHFXeGFsdG9SZFBvd0hpMHpnNklkeEpsQnYvRU5ibmtQWDRmSEE5eDlXYnhJdkFoZ2wyNkdFRkwwV2pQWmVQWDNBSHBXc29nNk9rUWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI3MDUwCWZpbGU6Tm92ZWxPUy1TZXR1cC1pbnRlbC5kbWcKWGpwYUFScWpSMUk0YlRXSWtPNU5PNG0wTjlCdGVFRUZ4WlUrUTlMNlBIU3FLa0grV0kwa29zOEEwRGZpWDVWb21TV3FLbVVPV0YveVJnbTBEWnByQUE9PQo=",
-      "url": "https://github.com/novelos-studio/download/releases/download/v1.7.0/NovelOS-Setup-intel.dmg"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcXlDUjNMRDVNVlBNRHFXemk0R0diYXhvQ1h4UTZaRXNEWTlkelFCdjgvK3RySXI0eExPZGkvZjRwbzNMZnp0b3YrT21LTk56Z0E4c0R1bVpMVnowSnVkWjVTa1VWUFFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjU2NTkzCWZpbGU6Tm92ZWxPUy1TZXR1cC1pbnRlbC5kbWcKNjhrWTh5YjV1UnZnNFdIL2Y2MFVOaVJyNzhtQzFhMGQrZlNLTkdmbituaEs0M1pndjlrVkdiSTdvRVh5a3ZSUUx3R2R6REVhSTdiRG1wZVFXMStvQ1E9PQo=",
+      "url": "https://github.com/novelos-studio/download/releases/download/v1.7.1/NovelOS-Setup-intel.dmg"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcXlDUjNMRDVNVkUxZ0tuajRUUndLenJkK0lWeXNiS2JUaytsRWcrblNGU2lvWHVtdVQzKy9CR05WbEJhVnkwcXN3dmdHSUNTQ3Y2ZXk2dGI0RHJSNWJQQXpER3dBdXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTM4NjQzCWZpbGU6Tm92ZWxPUy1TZXR1cC5tc2kKQlBTYnRjTkhYaERxczZCSVM2bFdMMCtweXEzeDQ3eFlYRFlUWHRzTENIMFhzc0xWSzB0bFliRStsWmk4VDFtMWRkSmUvODFxSmxwekRsamt5azlFQlE9PQo=",
-      "url": "https://github.com/novelos-studio/download/releases/download/v1.7.0/NovelOS-Setup.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcXlDUjNMRDVNVk5oR2FLczk0WVRCU1djMXNobDk2MTFxYjljUTBNcHk0UUYvRGprMXFyOVA1dWpzdnhMVEJrS3BkY1hZcGNjTTF4eWNURUY3NTdEYXpsbUIydFJKOXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjU2NTkwCWZpbGU6Tm92ZWxPUy1TZXR1cC5tc2kKbEFtMTQxZGgxYW44V3VzdERCNzJESkgrUXJLRml0cXN0QzF3U1pCWU5LZmU1cWViTy94VkFDdTVyelZ2dDVVSi9RelQ0TzMvRW03aEhWUGVJODZHQ2c9PQo=",
+      "url": "https://github.com/novelos-studio/download/releases/download/v1.7.1/NovelOS-Setup.msi"
     }
   }
 }
