@@ -4,44 +4,44 @@
   "pub_date": "2026-12-21T11:48:54Z",
   "release_url": "https://github.com/novelos-studio/download/releases/tag/v1.7.3",
   "notes": "A new version of NovelOS is available. Download the latest version from https://novelos.studio/downloads and install it manually.",
-  "release_notes": "## Fixed\n\n- **Your license stays active in January.** The service that checks license keys is changing in January 2027. NovelOS 1.4.1 to 1.7.2 could read that change as an unknown key, show the activation screen to someone who has paid, and refuse the key when it is entered again. Version 1.7.3 prevents this. Please install it before January 1. Your books are not affected.",
+  "release_notes": "## Fixed\n\n- **Your license stays active in January.** The service that checks license keys is changing in January 2027. NovelOS 1.4.1 to 1.7.2 could read that change as an unknown key, show the activation screen to someone who has paid, and refuse the key when it is entered again. Version 1.7.3 prevents this. Please install it before January 1. Your books are not affected.\n- **Spark boards are no longer lost.** On desktop, a change made while Spark was still opening could replace all your saved boards with one new board. NovelOS now waits until your boards have loaded before it saves.\n- **Sync no longer removes items that went missing by mistake.** If boards or other items disappeared from one device without being deleted, the next sync could remove them from your cloud copy too. Sync now puts them back on that device. Items you delete yourself stay deleted. On desktop and phone.\n- **Character pictures continue after an error.** When one picture in a set failed, trying again made every picture again. NovelOS now keeps the finished pictures and makes only the ones that are missing. Reference pictures are also smaller, so they upload faster on a slow connection. On desktop and phone.\n- **The Linux .rpm works on Fedora 45.** The app could not open because Fedora 45 no longer includes a library it needs. The .rpm now installs that library too.\n\n## Changed\n\n- **New 1.7.3 files.** The first 1.7.3, released earlier on December 21, had only the license fix. If you downloaded it, download it again from novelos.studio/downloads. The app cannot offer it as an update because the version number is the same.",
   "downloads": {
     "darwin-aarch64": {
       "url": "https://github.com/novelos-studio/download/releases/download/v1.7.3/NovelOS.app.tar.gz",
-      "size": 20121188,
-      "sha256": "bb281384e9160f0bda8716e28d6c5a45cc20c486597fe0ad58ec27ae454e64f2",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcXlDUjNMRDVNVkEvSlRENmtoL09uWGdDdFdJb2lJandpank4YTJLcDNzYTJITmZobU5NUW9BOUQ5REVMOEp1UExmeUdPSjU4ekVPT1pKeWt5cHZYcnBvTXRubE9jaVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODUzNzUzCWZpbGU6Tm92ZWxPUy5hcHAudGFyLmd6CmppQ2hKaEFUTjVELzYyanI1dGNMN0JOK256WDFuczNoYmdpUGYvU1R5c3lzR3VGR09TeG5PUkFoMS95cWlTeG1ROUNGdFVOUmw5Qm5BVkdQYlgxMEFBPT0K"
+      "size": 20126088,
+      "sha256": "e701f7e5918edcfd720aad4f7490976a983d062b3362c1b8c643dbcd3bf85149",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcXlDUjNMRDVNVkRmZGJ5SDJkcnl0ZFEyYkFzTW04a2UxeEhNbXJxc3Z5VHU5cVlNNDZjYnc3bmMyc3owS3Nva3JMb3BKaU1mM3pZVGh6UXRCc3JqdGpjUFJUZ3Fwd0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU5NTc4CWZpbGU6Tm92ZWxPUy5hcHAudGFyLmd6CklFOWtpSndkUm55bWRPbG1kNzczT1V6c2xVUUFHTnFjTFgvWG1DbjA2b1hIT08wMVFkaFdHSWtjb21IRlhGODk4Z3dGd3c1VUtVNVZxVHpvUlhTcUN3PT0K"
     },
     "darwin-x86_64": {
       "url": "https://github.com/novelos-studio/download/releases/download/v1.7.3/NovelOS-intel.app.tar.gz",
-      "size": 20587751,
-      "sha256": "e935fd64e4a45c1156f8f62a0ee6050d8b9fb75cd4369e51348a6fce4d49d1a9",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcXlDUjNMRDVNVks5SVFJTEdselFha3RydVdkYTdhbWlzQ3VkNzRLTlkzekVzSnJFZ2dUbElNbnUxN0hMZEQ5aDg2S3lXU0dRWVNLZmJjMWlmRFRSMjVQbGJxcEZPaXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODUzNzU1CWZpbGU6Tm92ZWxPUy1pbnRlbC5hcHAudGFyLmd6CkgxZnBmeEN3L1hObkp0STY3RDBkYXdMbkRQUjZNZUxlOGF1OTBQeHdjQ1hYTTZ6VVhFZ2Fvc0dzQ2xQU20wSlVUT3lISFFGK0VnUTd4SW1DNzhLU0J3PT0K"
+      "size": 20590158,
+      "sha256": "e3c6f85e03a4f65431929d55642ee922174acefc5c8b03bbe2533db04929f615",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcXlDUjNMRDVNVkVWVHcvemhmNTR6Wmk4K3lHZ2VZR0pWcmRnbWpXempLWm9BSHJXVVpWQ04zTldROU1rcnNkTS9NQ1BYY1EwUkFiUkhBVktWVW9UQlJtbGpmV2wwNFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU5NTc5CWZpbGU6Tm92ZWxPUy1pbnRlbC5hcHAudGFyLmd6ClhSR2lNbEdIRGFWeDhJYTlnS0xpZ2k5V25idHBPTllhVHNaSVBCenBCT3d1N1ZFYUFVWFc1UFRxV2tzVmNSTkVZQmQ3NjZjZFFsdEw2N0wwY0dyUURnPT0K"
     },
     "windows-x86_64-nsis": {
       "url": "https://github.com/novelos-studio/download/releases/download/v1.7.3/NovelOS-Setup.exe",
-      "size": 15583868,
-      "sha256": "71ced952c3ba62460bd9133b3ea6d995d643cf2c124714493424d09c6ceb444c",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcXlDUjNMRDVNVktYY29zZmtNckNua1dLZVo3WW95RGJ1Ty9WWUp2Sy9sZGZIakVCaFpxRTBETXVDS0hwQXpTcktwUnZFNUl0ZFpmTnZXa3pkT2JTdGtnT2JXbzZWcEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODUzNzU3CWZpbGU6Tm92ZWxPUy1TZXR1cC5leGUKUGdhK1MzWnpkekhDSGwwZ2lhYkpxSmhoVEt0SkNxZHhud1dWS2xoRnowWnBIZ0xTRHZscERJUXVVZmlYZVBFK1I1VFhuZEUxdFd5bVJ6VklUSWh0Qnc9PQo="
+      "size": 15577830,
+      "sha256": "ed4757e31187bcea0fc1d4405e184121b4d1077bd1f6efccf2dd700c77f3ae9c",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcXlDUjNMRDVNVk9OZ2FvVHBMeTFpNDArdGlpUHEvNDRML25ZZzJ4eWxmWVVKVlRvOVgwZ1RuTkdGSTdNODhkWjVMQ0VqTnVtb1ZHYzhNTmhmTTBrL2dWU3Rka2VsSFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU5NTgxCWZpbGU6Tm92ZWxPUy1TZXR1cC5leGUKeWRMMnh0VFlOOE1KRjBZcTZMVDB3aVhISjRTSVFkeWZYOWMrQkNib1lmTEhUTkFROE5QU3ZOSFRQb3kzOTRhWHcvRkl0YjE5azhtMjFySDFRQUxDQXc9PQo="
     },
     "windows-x86_64-msi": {
       "url": "https://github.com/novelos-studio/download/releases/download/v1.7.3/NovelOS-Setup.msi",
       "size": 18178048,
-      "sha256": "7a9ff2fd077491d4b0ec4562c3cd976addace297377baed0aaacb0fca026b90d",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcXlDUjNMRDVNVkVzMXk5OHQ2QnFNa0VJYWZrRi80RkhzUmsvTFEraTgrdUt0eE5QaUVna3BteVo5TzdlUTQydW13aER1Vlp5WFpnYzNvT2RDdjV2SjdvNHhLMUdlWndzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODUzNzU5CWZpbGU6Tm92ZWxPUy1TZXR1cC5tc2kKMEVzNmJnWXBpMFZDK1J4VE9DdHlDQ0hMdlVGYTVSUjBPOWM2cU1CTFJFZlVNT2tzaG9EK1hXSWczWlFUbWF2aVh5aWlZWGRySUM0K3hoc3VWcVkyQXc9PQo="
+      "sha256": "9679e3aa514359684367e36104e05c58bb4aa1314c79c0dc883ab2fbd7312804",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcXlDUjNMRDVNVkFhcFNaa2VFMENRKzhOOHRmQVh5bVY0N3BGK2lPQXVyZE1vWkVOeENmclgwdUxwVGE2LzA0YkdrVERRNXNlZW4rV0U2dUlubEt4ZlhlSFNSTjd6aWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU5NTgyCWZpbGU6Tm92ZWxPUy1TZXR1cC5tc2kKc2g0c2xSbEt1Tkx4WERzVjBkUFBqWUlyNDZ4SUpzZTQzTUFFVGJKckV4NHltQm5Oblk5Szk1dWhUcEx6U2V5MWZsejNaVU9GeHJ1VVhnb0g2Qk5YQ0E9PQo="
     }
   },
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcXlDUjNMRDVNVkdJYTRub3FyZEtTV2hmNThhUVd0SE5Bd0l4ZlVhemM0bEJJUzVpeVdEY1FtSDVpUEpUelNBb2xKRTQ5K1E1WHBwbnFkZ0lHMU92ZVIzZFlSOEk2NndzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODUzNzYxCWZpbGU6Tm92ZWxPUy1TZXR1cC5kbWcKSWpMeGdUYkNLZ3Y1WFIrdTZib2I4SHVuS3VGeWgrV2VINnpYd0lxRjgycktTNU91N3dmN3h1Z2lrWk1iZGg2M242bXBHWnZKbTUweU1NODAvNXJnQ1E9PQo=",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcXlDUjNMRDVNVkJnRXNSVE4zdVY0NzBuejZma2FydW5rSjVHKzJVc1RMT1JQc3U1dkRRR1lTdnFYMkE4dDZhN3R5UlZsMVhFZnZZaFYraTFiQTJwRFBOUHZuM2prMndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU5NTg0CWZpbGU6Tm92ZWxPUy1TZXR1cC5kbWcKNXJIU3dUZStJSVFrcXJzUVRsU3IzT0VDRFlyNFlrNWZHM1FVUVZHSkw4c1ByWFJpcGpsVEhha29oTUxWTXhXTG1IdWlKc2l1QkZTMlIxNDRYWStZRGc9PQo=",
       "url": "https://github.com/novelos-studio/download/releases/download/v1.7.3/NovelOS-Setup.dmg"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcXlDUjNMRDVNVkhGQ0lBV3E5R1Z3dWFIZnRMVUVlcDI2MWt0T080Ym1SUXZsM2o1TGhpMUhWVnJnTGVVWGpiazJTaUl4WStaNHd3U25wRkYrdFp6QTNjdXpESG53YkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODUzNzYzCWZpbGU6Tm92ZWxPUy1TZXR1cC1pbnRlbC5kbWcKcjk3TXlUVXpBZlRqM3huRUV4MDBuYU0yYkZuc0RPbXloSzgrNHNFc1dFS2tEVXFXMmMyTzhYNms0TnR3MHcxMkRaa0FTS2NteWNBOVp4dXlvUnhXQnc9PQo=",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcXlDUjNMRDVNVkEzNThyM0lLZ0t2ZVIrWkVReDBkb3pLem1nL2w2d2Y5MlFqeTN0SUZ4eHhMSDB5V3NxNzc0TmNxUGhiOW9SdDdFa1VuSVJac2pKTWJqUklKaExLQkFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU5NTg2CWZpbGU6Tm92ZWxPUy1TZXR1cC1pbnRlbC5kbWcKMlVMdk54NUhHSSs3RzMydnR2dG9qL0RucldYTk53MVdxRmc1TTByb2FXbzNEa3VBWUwzTTlCb1FDaXBUd00xTEdqODJ1amR5REV5bTRWZ0UwSDk4QXc9PQo=",
       "url": "https://github.com/novelos-studio/download/releases/download/v1.7.3/NovelOS-Setup-intel.dmg"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcXlDUjNMRDVNVkVzMXk5OHQ2QnFNa0VJYWZrRi80RkhzUmsvTFEraTgrdUt0eE5QaUVna3BteVo5TzdlUTQydW13aER1Vlp5WFpnYzNvT2RDdjV2SjdvNHhLMUdlWndzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODUzNzU5CWZpbGU6Tm92ZWxPUy1TZXR1cC5tc2kKMEVzNmJnWXBpMFZDK1J4VE9DdHlDQ0hMdlVGYTVSUjBPOWM2cU1CTFJFZlVNT2tzaG9EK1hXSWczWlFUbWF2aVh5aWlZWGRySUM0K3hoc3VWcVkyQXc9PQo=",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcXlDUjNMRDVNVkFhcFNaa2VFMENRKzhOOHRmQVh5bVY0N3BGK2lPQXVyZE1vWkVOeENmclgwdUxwVGE2LzA0YkdrVERRNXNlZW4rV0U2dUlubEt4ZlhlSFNSTjd6aWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU5NTgyCWZpbGU6Tm92ZWxPUy1TZXR1cC5tc2kKc2g0c2xSbEt1Tkx4WERzVjBkUFBqWUlyNDZ4SUpzZTQzTUFFVGJKckV4NHltQm5Oblk5Szk1dWhUcEx6U2V5MWZsejNaVU9GeHJ1VVhnb0g2Qk5YQ0E9PQo=",
       "url": "https://github.com/novelos-studio/download/releases/download/v1.7.3/NovelOS-Setup.msi"
     }
   }
